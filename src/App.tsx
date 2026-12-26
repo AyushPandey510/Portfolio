@@ -6,6 +6,7 @@ import CaseStudyPage from "./pages/CaseStudyPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import { cases } from "./content/cases";
 import { metaFor } from "./seo";
+import { Analytics } from "@vercel/analytics/react";
 
 // Keeps scroll position and the document title right on client-side navigation.
 function RouteEffects() {
@@ -41,6 +42,7 @@ const App = () => (
       ))}
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
+    <Analytics />
   </>
 );
 
